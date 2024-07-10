@@ -1,13 +1,13 @@
 The tutorials in this wiki will guide you step by step to complete the operations of customizing the interfaces supported by EaseChatUIKit. Through this tutorial, you will be able to:
 
-1. [Customize the conversation list](https://github.com/easemob/easemob-uikit-ios/wiki/Customize_the_conversation_list)
+1. [Customize the conversation list](./customize_the_conversation_list.md)
 
-2. [Customize the message list](https://github.com/easemob/easemob-uikit-ios/wiki/Customize_the_message_list)
+2. [Customize the message list](./custom_message_list.md)
 
-3. [Customize the address book](https://github.com/easemob/easemob-uikit-ios/wiki/Customize_the_contact_list)
+3. [Customize the address book](./customize_your_contact_list.md)
 
-4. [Customize contact details](https://github.com/easemob/easemob-uikit-ios/wiki/Customize_the_contact_details_page)
+4. [Customize contact details](./customize_the_contact_details_page.md)
 
-5. [Customize group details](https://github.com/easemob/easemob-uikit-ios/wiki/Customize_the_group_details_page)
+5. [Customize group details](custom_group_details_page.md)
 
-6. [Theme related](https://github.com/easemob/easemob-uikit-ios/wiki/Theme_related)
+6. [Theme related](./related_topics.md)
